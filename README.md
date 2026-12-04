@@ -130,6 +130,10 @@ Inline CSS mein CSS ko directly HTML element ke andar `style` attribute ki help 
 </p>
 ```
 
+**Output:**
+
+<img src="assets/output_images/1.png" width="600" height="250">
+
 **Use:** Jab kisi specific HTML element par styling apply karni ho.
 
 ## 2. Internal CSS
