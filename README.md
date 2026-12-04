@@ -162,6 +162,10 @@ Internal CSS mein CSS ko HTML document ke andar `<style>` element mein likha jat
 </body>
 </html>
 ```
+**Output:**
+
+<img src="assets/output_images/1.png" width="600" height="250">
+
 **Use:** Jab sirf ek HTML page ko style karna ho.
 
 ## 3. External CSS (Recommended)
@@ -194,6 +198,10 @@ h1 {
     font-size: 32px;
 }
 ```
+
+**Output:**
+
+<img src="assets/output_images/2.png" width="600" height="250">
 
 **Use:** Multiple pages wali websites ke liye ye best method hai, kyunki ek hi CSS file se multiple HTML pages ko style kiya ja sakta hai.
 
@@ -402,7 +410,7 @@ Jab mouse pointer link ke upar jayega, tab us link ka color red ho jayega.
 
 ---
 
-**index.html**
+**.html**
 
 ```html
 <!DOCTYPE html>
@@ -425,7 +433,7 @@ Jab mouse pointer link ke upar jayega, tab us link ka color red ho jayega.
 </body>
 </html>
 ```
-**style.css**
+**.css**
 
 ```css
 button:hover {
