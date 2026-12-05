@@ -1268,7 +1268,6 @@ button {
 **Output :**
 
 <img src="assets/output_images/22.png" width="600" height="250">
-<br>
 
 ---
 
