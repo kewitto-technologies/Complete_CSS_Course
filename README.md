@@ -642,7 +642,7 @@ a:link {
 
 <img src="assets/output_images/8.png" width="600" height="250">
 
-### Pseudo-Classes 6 — :link
+### Pseudo-Classes 7— :link
 
 ---
 
@@ -682,7 +682,7 @@ input:checked {
 
 <img src="assets/output_images/9.png" width="600" height="250">
 
-### Pseudo-Classes 7 — :disabled
+### Pseudo-Classes 8 — :disabled
 
 ---
 
@@ -723,7 +723,7 @@ button:disabled {
 
 <img src="assets/output_images/10.png" width="600" height="250">
 
-### Pseudo-Classes 8 — :enabled
+### Pseudo-Classes 9 — :enabled
 
 ---
 
@@ -764,7 +764,7 @@ button:enabled {
 
 <img src="assets/output_images/11.png" width="600" height="250">
 
-### Pseudo-Classes 9 — :required
+### Pseudo-Classes 10 — :required
 
 ---
 
@@ -809,7 +809,7 @@ input:required {
 
 <img src="assets/output_images/12.png" width="600" height="250">
 
-### Pseudo-Classes 10 — :valid
+### Pseudo-Classes 11 — :valid
 
 ---
 
@@ -851,7 +851,7 @@ input:valid {
 
 <img src="assets/output_images/13.png" width="600" height="250">
 
-### Pseudo-Classes 10 — :invalid
+### Pseudo-Classes 12 — :invalid
 
 ---
 
@@ -893,7 +893,7 @@ input:invalid {
 
 <img src="assets/output_images/14.png" width="600" height="250">
 
-### Pseudo-Classes 10 — :first child
+### Pseudo-Classes 13 — :first child
 
 ---
 
@@ -940,7 +940,7 @@ li:first-child {
 
 <img src="assets/output_images/15.png" width="600" height="250">
 
-### Pseudo-Classes 11 — :last child
+### Pseudo-Classes 14 — :last child
 
 ---
 
@@ -986,7 +986,7 @@ p:last-child {
 
 <img src="assets/output_images/16.png" width="600" height="250">
 
-### Pseudo-Classes 12 — :nth-child(n)
+### Pseudo-Classes 15 — :nth-child(n)
 
 ---
 
@@ -1031,7 +1031,7 @@ p:nth-child(3) {
 
 <img src="assets/output_images/17.png" width="600" height="250">
 
-### Pseudo-Classes 13 — :not()
+### Pseudo-Classes 16 — :not()
 
 ---
 
@@ -1075,7 +1075,7 @@ p:not(.special) {
 
 <img src="assets/output_images/18.png" width="600" height="250">
 
-### Pseudo-Classes 14 — :is()
+### Pseudo-Classes 17 — :is()
 
 ---
 
@@ -1121,7 +1121,7 @@ p:not(.special) {
 
 <img src="assets/output_images/19.png" width="600" height="250">
 
-### Pseudo-Classes 15 — :where()
+### Pseudo-Classes 18 — :where()
 
 ---
 
@@ -1167,7 +1167,7 @@ p:not(.special) {
 
 <img src="assets/output_images/20.png" width="600" height="250">
 
-### Pseudo-Classes 16 — :root
+### Pseudo-Classes 19 — :root
 
 ---
 
@@ -1224,7 +1224,7 @@ button {
 
 <img src="assets/output_images/21.png" width="600" height="250">
 
-### Pseudo-Classes 17 — :empty
+### Pseudo-Classes 20 — :empty
 
 ---
 
@@ -1268,6 +1268,7 @@ button {
 **Output :**
 
 <img src="assets/output_images/22.png" width="600" height="250">
+<br>
 
 ---
 
