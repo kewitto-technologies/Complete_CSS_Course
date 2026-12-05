@@ -406,7 +406,7 @@ Jab mouse pointer link ke upar jayega, tab us link ka color red ho jayega.
 | `:root` | Root HTML element |
 | `:empty` | Aisa element jiske andar koi child nahi hai |
 
-### Pseudo-Classes 1 — Hover
+### Pseudo-Classes 1 — :hover
 
 ---
 
@@ -444,14 +444,460 @@ button:hover {
 
 **Output:**
 
-<img src="assets/output_images/image1.png" width="600" height="250">
+<img src="assets/output_images/3.png" width="600" height="250">
 
-
-### Example 2 — First Child
+### Pseudo-Classes 2 — :focus
 
 ---
 
-**index.html**
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Button Focus Effect</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Focus Effect</h1>
+
+    <button>Click Me</button>
+
+</body>
+</html>
+```
+**.css**
+
+```css
+button:focus {
+    background-color: blue;
+    color: white;
+}
+```
+
+**Output:**
+
+<img src="assets/output_images/4.png" width="600" height="250">
+
+### Pseudo-Classes 3 — :focus-visible
+
+---
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Button Focus Visible Effect</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Focus Visible Effect</h1>
+
+    <button>Click Me</button>
+
+</body>
+</html>
+```
+**.css**
+
+```css
+button:focus-visible {
+    outline: 3px solid blue;
+    outline-offset: 3px;
+
+    /* outline-offset: 3px; property outline aur element ke beech distance (gap) create karti hai. */
+}
+```
+
+**Output:**
+
+<img src="assets/output_images/5.png" width="600" height="250">
+
+### Pseudo-Classes 4 — :active
+
+---
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Button Active Effect</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Active Effect</h1>
+    <button>Press Me</button>
+
+</body>
+</html>
+```
+**.css**
+
+```css
+button:active {
+    background-color: blue;
+    color: white;
+}
+```
+
+**Output:**
+
+<img src="assets/output_images/6.png" width="600" height="250">
+
+### Pseudo-Classes 5 — :visited
+
+---
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Visited Link Effect</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Visited Effect</h1>
+
+    <a href="https://www.google.com">Visit Google</a>
+
+</body>
+</html>
+```
+**.css**
+
+```css
+a:visited {
+    color: purple;
+}
+```
+
+**Output:**
+
+<img src="assets/output_images/7.png" width="600" height="250">
+
+### Pseudo-Classes 6 — :link
+
+---
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unvisited Link Effect</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Link Effect</h1>
+
+    <a href="https://www.google.com">Visit Google</a>
+</body>
+</html>
+```
+**.css**
+
+```css
+a:link {
+    color: green;
+}
+```
+
+**Output:**
+
+<img src="assets/output_images/8.png" width="600" height="250">
+
+### Pseudo-Classes 6 — :link
+
+---
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Checked Effect</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Checked Effect</h1>
+
+    <input type="checkbox" id="subscribe">
+    <label for="subscribe">Subscribe to Newsletter</label>
+
+</body>
+</html>
+```
+**.css**
+
+```css
+input:checked {
+    accent-color: green;
+}
+```
+
+**Output:**
+
+<img src="assets/output_images/9.png" width="600" height="250">
+
+### Pseudo-Classes 7 — :disabled
+
+---
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Disabled Effect</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Disabled Effect</h1>
+
+    <button disabled>Submit</button>
+
+</body>
+</html>
+```
+**.css**
+
+```css
+button:disabled {
+    background-color: gray;
+    color: white;
+    cursor: not-allowed;
+}
+```
+
+**Output:**
+
+<img src="assets/output_images/10.png" width="600" height="250">
+
+### Pseudo-Classes 8 — :enabled
+
+---
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Enabled Effect</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Enabled Effect</h1>
+
+    <button>Submit</button>
+
+</body>
+</html>
+```
+**.css**
+
+```css
+button:enabled {
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
+```
+
+**Output:**
+
+<img src="assets/output_images/11.png" width="600" height="250">
+
+### Pseudo-Classes 9 — :required
+
+---
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Required Effect</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Required Effect</h1>
+
+    <form>
+        <label for="username">Username:</label>
+        <input type="text" id="username" required>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
+```
+**.css**
+
+```css
+input:required {
+    border: 2px solid red;
+    background-color: #fff0f0;
+}
+```
+
+**Output:**
+
+<img src="assets/output_images/12.png" width="600" height="250">
+
+### Pseudo-Classes 10 — :valid
+
+---
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Valid Effect</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Valid Effect</h1>
+
+    <form>
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
+```
+**.css**
+
+```css
+input:valid {
+    border: 2px solid green;
+    background-color: #eaffea;
+}
+```
+
+**Output:**
+
+<img src="assets/output_images/13.png" width="600" height="250">
+
+### Pseudo-Classes 10 — :invalid
+
+---
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Invalid Effect</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Invalid Effect</h1>
+
+    <form>
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
+```
+**.css**
+
+```css
+input:invalid {
+    border: 2px solid red;
+    background-color: #ffeaea;
+}
+```
+
+**Output:**
+
+<img src="assets/output_images/14.png" width="600" height="250">
+
+### Pseudo-Classes 10 — :first child
+
+---
+
+**.html**
 
 
 
@@ -482,7 +928,7 @@ button:hover {
 </body>
 </html>
 ```
-**style.css**
+**.css**
 
 ```css
 li:first-child {
@@ -492,40 +938,340 @@ li:first-child {
 
 **Output :**
 
-<img src="assets/output_images/image2.png" width="600" height="250">
+<img src="assets/output_images/15.png" width="600" height="250">
 
-### Example 3 — Last Child
+### Pseudo-Classes 11 — :last child
+
+---
+
+**.html**
+
+
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Last Child</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Last Child</h1>
+
+    <div>
+        <p>First Paragraph</p>
+        <p>Second Paragraph</p>
+        <p>Third Paragraph</p>
+    </div>
+
+</body>
+</html>
+```
+**.css**
+
+```css
+p:last-child {
+    color: red;
+    font-weight: bold;
+}
+```
+
+**Output :**
+
+<img src="assets/output_images/16.png" width="600" height="250">
+
+### Pseudo-Classes 12 — :nth-child(n)
 
 ---
 
+**.html**
+
+
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Nth Child</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Nth Child</h1>
+
+    <div>
+        <p>First Paragraph</p>
+        <p>Second Paragraph</p>
+        <p>Third Paragraph</p>
+        <p>Fourth Paragraph</p>
+        <p>Fifth Paragraph</p>
+    </div>
+</body>
+</html>
+```
+**.css**
+
 ```css
-li:last-child {
-    color: green;
+p:nth-child(3) {
+    color: red;
+    font-weight: bold;
 }
 ```
 
-### Example 4 — Odd and Even Children
+**Output :**
 
-```css
-li:nth-child(odd) {
-    background-color: #f2f2f2;
-}
+<img src="assets/output_images/17.png" width="600" height="250">
 
-li:nth-child(even) {
-    background-color: #ddd;
-}
-```
-
-### Example 5 — Disabled Button
-
-```css
-button:disabled {
-    cursor: not-allowed;
-    opacity: 0.5;
-}
-```
+### Pseudo-Classes 13 — :not()
 
 ---
+
+**.html**
+
+
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Not Selector</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Not Selector</h1>
+
+    <div>
+        <p>First Paragraph</p>
+        <p class="special">Second Paragraph</p>
+        <p>Third Paragraph</p>
+        <p>Fourth Paragraph</p>
+    </div>
+</body>
+</html>
+```
+**.css**
+
+```css
+p:not(.special) {
+    color: blue;
+    font-weight: bold;
+}
+```
+
+**Output :**
+
+<img src="assets/output_images/18.png" width="600" height="250">
+
+### Pseudo-Classes 14 — :is()
+
+---
+
+**.html**
+
+
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Is Selector</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Is Selector</h1>
+
+    <div>
+        <h2>Heading 2</h2>
+        <h3>Heading 3</h3>
+        <p>This is a paragraph.</p>
+    </div>
+
+</body>
+</html>
+```
+**.css**
+
+```css
+:is(h1, h2, h3) {
+    color: blue;
+    font-family: Arial, sans-serif;
+}
+```
+
+**Output :**
+
+<img src="assets/output_images/19.png" width="600" height="250">
+
+### Pseudo-Classes 15 — :where()
+
+---
+
+**.html**
+
+
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Where Selector</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Where Selector</h1>
+
+    <div>
+        <h2>Heading 2</h2>
+        <h3>Heading 3</h3>
+        <p>This is a paragraph.</p>
+    </div>
+
+</body>
+</html>
+```
+**.css**
+
+```css
+:where(h1, h2, h3) {
+    color: blue;
+    font-family: Arial, sans-serif;
+}
+```
+
+**Output :**
+
+<img src="assets/output_images/20.png" width="600" height="250">
+
+### Pseudo-Classes 16 — :root
+
+---
+
+**.html**
+
+
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Root Selector</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Root Selector</h1>
+    <p>This is a paragraph.</p>
+    <button>Click Me</button>
+
+</body>
+</html>
+```
+**.css**
+
+```css
+:root {
+    --primary-color: blue;
+    --text-color: black;
+    --font-size: 20px;
+}
+
+h1 {
+    color: var(--primary-color);
+}
+
+p {
+    color: var(--text-color);
+    font-size: var(--font-size);
+}
+
+button {
+    background-color: var(--primary-color);
+    color: white;
+}
+```
+
+**Output :**
+
+<img src="assets/output_images/21.png" width="600" height="250">
+
+### Pseudo-Classes 17 — :empty
+
+---
+
+**.html**
+
+
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Empty Selector</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Empty Selector</h1>
+
+    <div class="box"></div>
+
+    <div class="box">
+        <p>This box contains content.</p>
+    </div>
+</body>
+</html>
+```
+**.css**
+
+```css
+.box:empty {
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+    border: 2px solid blue;
+}
+```
+
+**Output :**
+
+<img src="assets/output_images/22.png" width="600" height="250">
+
+---
+
+
 
 # 6. Pseudo-Elements
 
