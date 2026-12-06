@@ -1307,7 +1307,31 @@ p::first-letter {
 | `::marker` | List markers ko style karta hai |
 | `::file-selector-button` | File input button ko style karta hai |
 
-### Example 1 — Before
+### Pseudo-Element 1 — ::before
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Before Pseudo-element</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="heading">Welcome to CSS</h1>
+
+</body>
+</html>
+```
+
+**.css**
 
 ```css
 .heading::before {
@@ -1316,7 +1340,35 @@ p::first-letter {
 }
 ```
 
-### Example 2 — After
+**output:**
+
+<img src="assets/output_images/23.png" width="600" height="250">
+
+### Pseudo-Element 2 — ::after
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS After Pseudo-element</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button class="button">Learn More</button>
+
+</body>
+</html>
+```
+
+**.css**
 
 ```css
 .button::after {
@@ -1324,7 +1376,163 @@ p::first-letter {
 }
 ```
 
-### Example 3 — Placeholder
+**output:**
+
+<img src="assets/output_images/24.png" width="600" height="250">
+
+### Pseudo-Element 3 — ::first-letter
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS First Letter</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS First Letter</h1>
+
+    <p class="text">
+        Welcome to the world of CSS.
+    </p>
+
+</body>
+</html>
+```
+
+**.css**
+
+```css
+.text::first-letter {
+    color: red;
+    font-size: 40px;
+    font-weight: bold;
+}
+```
+
+**output:**
+
+<img src="assets/output_images/25.png" width="600" height="250">
+
+### Pseudo-Element 4 — ::first-line
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS First Line</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS First Line</h1>
+
+    <p class="text">
+        Welcome to the world of CSS.
+    </p>
+
+</body>
+</html>
+```
+
+**.css**
+
+```css
+.text::first-line {
+    color: blue;
+    font-weight: bold;
+    font-size: 20px;
+}
+```
+
+**output:**
+
+<img src="assets/output_images/26.png" width="600" height="250">
+
+### Pseudo-Element 5 — ::selection
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Selection</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Selection Effect</h1>
+
+    <p>
+        Welcome to the world of CSS.
+        CSS is used to style HTML elements.
+    </p>
+
+</body>
+</html>
+```
+
+**.css**
+
+```css
+::selection {
+    background-color: rgb(0, 145, 255);
+    color: black;
+}
+```
+
+**output:**
+
+<img src="assets/output_images/27.png" width="600" height="250">
+
+### Pseudo-Element 6 — ::placeholder
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Placeholder</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Placeholder Effect</h1>
+
+    <input type="text" placeholder="Enter your name">
+
+</body>
+</html>
+```
+
+**.css**
 
 ```css
 input::placeholder {
@@ -1333,14 +1541,95 @@ input::placeholder {
 }
 ```
 
-### Example 4 — Selection
+**output:**
+
+<img src="assets/output_images/28.png" width="600" height="250">
+
+### Pseudo-Element 7 — ::marker
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Marker</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Marker Effect</h1>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+</body>
+</html>
+```
+
+**.css**
 
 ```css
-::selection {
-    background-color: yellow;
-    color: black;
+li::marker {
+    color: red;
+    font-size: 25px;
 }
 ```
+
+**output:**
+
+<img src="assets/output_images/29.png" width="600" height="250">
+
+### Pseudo-Element 8 — ::file-selector-button
+
+**.html**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS File Selector Button</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS File Selector Button</h1>
+
+    <input type="file">
+
+</body>
+</html>
+```
+
+**.css**
+
+```css
+input::file-selector-button {
+    background-color: blue;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+```
+
+**output:**
+
+<img src="assets/output_images/30.png" width="600" height="250">
 
 **Note:** `::before` aur `::after` se generated content display karne ke liye usually `content` property ki zarurat hoti hai.
 
