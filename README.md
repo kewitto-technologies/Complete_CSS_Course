@@ -385,26 +385,26 @@ Jab mouse pointer link ke upar jayega, tab us link ka color red ho jayega.
 
 | Pseudo-Class | Use |
 |---|---|
-| `:hover` | Jab mouse kisi element ke upar le jaate hain. |
-| `:focus` | 	Jab kisi element par click karke ya Tab se focus aata hai. |
-| `:focus-visible` | Jab keyboard se focus karne par outline dikhai deti hai. |
-| `:active` |   Jab kisi button ko press karke rakhte hain. |
-| `:visited` | 	Jis link ko pehle hi open kar chuke hain. |
-| `:link` | Jis link ko abhi tak open nahi kiya hai. |
-| `:checked` | 	Jab checkbox ya radio button par tick laga ho. |
-| `:disabled` | Jab kisi button ya input ko use nahi kar sakte. |
-| `:enabled` | Jab kisi button ya input ko use kar sakte hain. |
-| `:required` | Jis input field ko bharna zaroori hai. |
-| `:valid` | Jab input mein sahi information dali ho. |
-| `:invalid` | 	Jab input mein galat information dali ho.|
-| `:first-child` | Parent ka sabse pehla child. |
+| `:hover` | Jab mouse pointer element ke upar ho |
+| `:focus` | Jab element focus receive kare |
+| `:focus-visible` | Jab appropriate condition mein focus indicator show ho |
+| `:active` | Jab element activate ho raha ho |
+| `:visited` | Pehle visit kiye gaye links |
+| `:link` | Abhi tak visit nahi kiye gaye links |
+| `:checked` | Checked checkbox ya radio button |
+| `:disabled` | Disabled form control |
+| `:enabled` | Enabled form control |
+| `:required` | Required input field |
+| `:valid` | Validation pass karne wala input |
+| `:invalid` | Validation fail karne wala input |
+| `:first-child` | Parent ka first child |
 | `:last-child` | Parent ka last child |
-| `:nth-child(n)` | Parent ka kisi bhi number wala child.|
-| `:not()` | Jo element di hui condition mein nahi aata. |
-| `:is()` | Ek saath kai elements ko select karna. |
-| `:where()` | 	Ek saath kai elements ko select karna, bina extra specificity ke. |
-| `:root` | HTML page ka sabse main element. |
-| `:empty` | Aisa element jiske andar kuch bhi nahi hai. |
+| `:nth-child(n)` | Particular position par present child |
+| `:not()` | Jo given selector ko match nahi karta |
+| `:is()` | List mein diye gaye kisi bhi selector ko match karta hai |
+| `:where()` | `:is()` jaisa, lekin zero specificity ke saath |
+| `:root` | Root HTML element |
+| `:empty` | Aisa element jiske andar koi child nahi hai |
 
 ### Pseudo-Classes 1 — :hover
 
@@ -1298,14 +1298,14 @@ p::first-letter {
 
 | Pseudo-Element | Use |
 |---|---|
-| `::before` | Element ke text se pehle kuch add karna. |
-| `::after` | Element ke text ke baad kuch add karna. |
-| `::first-letter` | Text ke pehle letter ko style karna. |
-| `::first-line` | 	Text ki pehli line ko style karna. |
-| `::selection` | 	Mouse se select kiye gaye text ko style karna. |
-| `::placeholder` | 	Input box ke andar likhe hint text ko style karna. |
-| `::marker` | 	List ke bullet points aur numbers ko style karna. |
-| `::file-selector-button` | 	File upload ke Choose File button ko style karna.|
+| `::before` | Element ke content se pehle generated content add karta hai |
+| `::after` | Element ke content ke baad generated content add karta hai |
+| `::first-letter` | First letter ko style karta hai |
+| `::first-line` | First line ko style karta hai |
+| `::selection` | Selected text ko style karta hai |
+| `::placeholder` | Placeholder text ko style karta hai |
+| `::marker` | List markers ko style karta hai |
+| `::file-selector-button` | File input button ko style karta hai |
 
 ### Pseudo-Element 1 — ::before
 
